@@ -7,7 +7,7 @@ interface LoginProps {
 }
 
 export default function Login({ onLogin }: LoginProps) {
-  const [email, setEmail] = useState('admin@sysdatec.com');
+  const [email, setEmail] = useState('admin@myhelpdesk.com');
   const [password, setPassword] = useState('admin123');
   const [error, setError] = useState('');
 
@@ -33,7 +33,7 @@ export default function Login({ onLogin }: LoginProps) {
               </svg>
             </div>
             <div>
-              <h1 className="text-xl font-extrabold text-gray-900">SysdatecCorp</h1>
+              <h1 className="text-xl font-extrabold text-gray-900">HelpDesk</h1>
               <p className="text-xs text-gray-500 font-medium">AI Ticket Workspace</p>
             </div>
           </div>

@@ -4,7 +4,7 @@ interface DemoUser extends AuthUser {
   password: string;
 }
 
-const STORAGE_KEY = 'sysdatec_demo_user';
+const STORAGE_KEY = 'myhelpdesk_demo_user';
 
 // Prompt: Build a frontend-only demo authentication module in TypeScript for React with fixed admin, 
 // support agent, and customer roles; include typed users, credential validation, localStorage session 
@@ -14,15 +14,15 @@ const STORAGE_KEY = 'sysdatec_demo_user';
 const demoUsers: DemoUser[] = [
   {
     id: 1,
-    name: 'Admin Sysdatec',
-    email: 'admin@sysdatec.com',
+    name: 'Admin',
+    email: 'admin@myhelpdesk.com',
     password: 'admin123',
     role: 'admin'
   },
   {
     id: 2,
     name: 'Test User',
-    email: 'agente@sysdatec.com',
+    email: 'agente@myhelpdesk.com',
     password: 'agente123',
     role: 'agent'
   },

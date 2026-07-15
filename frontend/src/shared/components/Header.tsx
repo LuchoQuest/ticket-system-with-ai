@@ -36,7 +36,7 @@ export default function Header({ user, onLogout, onNavigateToConfig }: HeaderPro
             </svg>
             
             <span className="font-extrabold text-lg text-gray-800 tracking-tight flex items-center">
-              Sysdatec<span className="text-[#EC5D01]">Corp</span>
+              HelpDesk
             </span>
           </div>
         </div>

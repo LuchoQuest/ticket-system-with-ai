@@ -121,8 +121,8 @@ Authentication is provided as a local demo flow so each application role can be 
 
 | Role | Email | Password | Access |
 | --- | --- | --- | --- |
-| Administrator | `admin@sysdatec.com` | `admin123` | All tickets, ticket management, audit log, and AI assistant |
-| Support agent | `agente@sysdatec.com` | `agente123` | All tickets, ticket management, and AI assistant |
+| Administrator | `admin@myhelpdesk.com` | `admin123` | All tickets, ticket management, audit log, and AI assistant |
+| Support agent | `agente@myhelpdesk.com` | `agente123` | All tickets, ticket management, and AI assistant |
 | Customer | `cliente@demo.com` | `cliente123` | Own tickets, comments, and AI assistant |
 
 The login screen also displays these credentials and can populate them automatically.

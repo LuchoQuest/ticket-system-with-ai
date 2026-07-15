@@ -291,7 +291,7 @@ export default function App() {
         <main className="flex-1 p-8">
           <header className="mb-6 flex justify-between items-center">
             <div className="text-left">
-              <span className="text-xs text-[#EC5D01] font-bold uppercase tracking-wider">Sysdatec Mesa de Ayuda</span>
+              <span className="text-xs text-[#EC5D01] font-bold uppercase tracking-wider">Mesa de Ayuda</span>
               <h2 className="text-2xl font-extrabold tracking-tight text-gray-900 mt-0.5">
                 {activeMenuLabel}
               </h2>
